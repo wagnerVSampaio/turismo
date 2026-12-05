@@ -6,6 +6,7 @@ import PlaceGallery from '../components/place/PlaceGallery'
 import PlaceMapCard from '../components/place/PlaceMapCard'
 import PlaceCard from '../components/place/PlaceCard'
 import DidYouKnow from '../components/place/DidYouKnow'
+import ShareQR from '../components/place/ShareQR'
 
 export default function PlaceDetail() {
   const { slug = '' } = useParams()
@@ -27,6 +28,11 @@ export default function PlaceDetail() {
   return (
     <>
       <PlaceHero place={place} />
+           
+
+      <div className="container share-bar">
+        <ShareQR title={place.name} />
+      </div>
 
       <div className="container place-layout">
         <div className="place-layout__main">

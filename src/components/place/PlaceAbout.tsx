@@ -5,6 +5,8 @@ import type { Place } from '../../types/place'
 export default function PlaceAbout({ place }: { place: Place }) {
   const icon = categories[place.category].icon
 
+  
+
   return (
     <section className="place-about">
       <SectionTitle icon={icon}>Sobre o local</SectionTitle>
